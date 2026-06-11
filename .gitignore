@@ -35,6 +35,3 @@ screenshots/
 
 # Test output
 test-results/
-
-# Android
-*.apk
