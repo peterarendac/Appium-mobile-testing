@@ -1,4 +1,4 @@
-# Appium Mobile Automation Testing
+# TASK 3: Appium Mobile Automation Testing
 
 This project demonstrates mobile test automation using Appium, WebdriverIO and TypeScript on an Android emulator.
 
