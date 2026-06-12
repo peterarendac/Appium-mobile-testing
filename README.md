@@ -61,9 +61,7 @@ appium
 npx wdio run wdio.conf.ts
 ```
 
-## Purpose
-
-This project was created as part of learning mobile test automation and demonstrates the ability to:
+## Performed activites:
 
 * Configure Appium and WebdriverIO
 * Work with Appium Inspector for element identification
